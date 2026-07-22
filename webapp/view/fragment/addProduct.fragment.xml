@@ -1,0 +1,57 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <Dialog
+        id="addProductDialog"
+        title="Add Product">
+
+        <content>
+
+            <VBox class="sapUiSmallMargin">
+                 
+                <Label text="Product ID"/>
+                <Input value="{/newProduct/ProductID}"/>
+
+                <Label text="Product Name"/>
+                <Input value="{/newProduct/ProductName}"/>
+
+                <Label text="Supplier ID"/>
+                <Input value="{/newProduct/SupplierID}"/>
+
+                <Label text="Category ID"/>
+                <Input value="{/newProduct/CategoryID}"/>
+
+                <Label text="Quantity Per Unit"/>
+                <Input value="{/newProduct/QuantityPerUnit}"/>
+
+                <Label text="Unit Price"/>
+                <Input value="{/newProduct/UnitPrice}"/>
+
+                <Label text="Units In Stock"/>
+                <Input value="{/newProduct/UnitsInStock}"/>
+
+                <CheckBox
+                    text="Discontinued"
+                    selected="{/newProduct/Discontinued}"/>
+
+            </VBox>
+
+        </content>
+
+        <beginButton>
+            <Button
+                text="Save"
+                type="Emphasized"
+                press=".onSaveProduct"/>
+        </beginButton>
+
+        <endButton>
+            <Button
+                text="Cancel"
+                press=".onCloseAddProduct"/>
+        </endButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>
