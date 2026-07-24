@@ -1,0 +1,72 @@
+<mvc:View controllerName="pmappodata.controller.productDetail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form"
+   >
+<Page
+        title="Product Details"
+        showNavButton="true"
+        navButtonPress=".onNavBack"
+    >
+        <content>
+            <ObjectHeader
+                title="{ProductName}"
+                number="$ {UnitPrice}"
+            />
+
+            <form:SimpleForm
+                editable="false"
+                layout="ResponsiveGridLayout"
+            >
+                <Label text="Product ID" />
+                <Text text="{ProductID}" />
+
+                <Label text="Supplier ID" />
+                <Text text="{SupplierID}" />
+
+                <Label text="Category ID" />
+                <Text text="{CategoryID}" />
+
+                <Label text="Quantity Per Unit" />
+                <Text text="{QuantityPerUnit}" />
+
+                <Label text="Units In Stock" />
+                <Text text="{UnitsInStock}" />
+
+                <Label text="Units On Order" />
+                <Text text="{UnitsOnOrder}" />
+
+                <Label text="Reorder Level" />
+                <Text text="{ReorderLevel}" />
+
+                <Label text="Discontinued" />
+                <CheckBox
+                    selected="{Discontinued}"
+                    editable="false"
+                />
+            </form:SimpleForm>
+            <Panel headerText="Supplier Details">
+                <form:SimpleForm
+                    editable="false"
+                    layout="ResponsiveGridLayout"
+                >
+                    <Label text="Company Name" />
+                    <Text text="{Supplier/CompanyName}" />
+
+                    <Label text="Contact Name" />
+                    <Text text="{Supplier/ContactName}" />
+
+                    <Label text="City" />
+                    <Text text="{Supplier/City}" />
+
+                    <Label text="Country" />
+                    <Text text="{Supplier/Country}" />
+
+                    <Label text="Phone" />
+                    <Text text="{Supplier/Phone}" />
+                </form:SimpleForm>
+            </Panel>
+        </content>
+    </Page>
+
+</mvc:View>
